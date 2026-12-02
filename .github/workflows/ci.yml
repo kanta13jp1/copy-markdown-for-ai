@@ -47,10 +47,10 @@ jobs:
                   path: /tmp/plugin-artifact
             - name: Extract built plugin ZIP
               run: |
-                  mkdir -p /tmp/plugin-dist
-                  unzip -q /tmp/plugin-artifact/copy-markdown-for-ai.zip -d /tmp/plugin-dist
+                  mkdir -p ./plugin-dist
+                  unzip -q /tmp/plugin-artifact/copy-markdown-for-ai.zip -d ./plugin-dist
             - name: WordPress Plugin Check (PCP)
-              uses: WordPress/plugin-check-action@v1
+              uses: WordPress/plugin-check-action@v1.1.9
               with:
-                  plugin-dir: /tmp/plugin-dist/copy-markdown-for-ai
+                  build-dir: ./plugin-dist/copy-markdown-for-ai
                   exclude-checks: file_type
