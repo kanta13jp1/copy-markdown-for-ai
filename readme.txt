@@ -42,6 +42,10 @@ Yes. Set **Auto-Insert Position** to **Disabled** in **Settings > Copy Markdown 
 
 Auto-insertion automatically skips posts that already contain the block or shortcode to avoid duplicate action bars.
 
+== Screenshots ==
+
+1. Front-end Copy Markdown for AI action bar displaying Copy as Markdown, Download .md, Ask ChatGPT, and Ask Claude buttons with instant clipboard confirmation.
+
 == Changelog ==
 
 = 0.1.0 =
