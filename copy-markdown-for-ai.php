@@ -4,7 +4,6 @@
  * Description:       Add lightweight Copy as Markdown, Download .md, and Ask AI buttons to your posts and pages.
  * Version:           0.1.0
  * Requires at least: 6.5
- * Tested up to:      6.8
  * Requires PHP:      7.4
  * Author:            kanta13jp1
  * License:           GPL-2.0-or-later
