@@ -10,3 +10,5 @@ package-lock.json
 README.md
 *.zip
 .wordpress-org
+CONTRIBUTING.md
+CODE_OF_CONDUCT.md
